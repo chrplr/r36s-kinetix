@@ -8,8 +8,8 @@ on the device.
 
 ## Status
 
-Works on an R36S running ArkOS (played on 2026-12-29). Loading time and frame rate there
-have not been recorded yet; the game writes both to its log.
+Works on an R36S running ArkOS. One session on 2026-12-29, measured from the game's own
+log: 2.6 s to load, then 59.4 to 59.9 frames per second (eleven 10-second averages).
 
 ## Controls
 
