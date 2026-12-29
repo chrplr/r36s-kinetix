@@ -32,7 +32,8 @@ faster balls.
 
 ## Install
 
-1. Run `make package`, which builds `dist/kinetix-r36s.zip`.
+1. Download `kinetix-r36s.zip` from the
+   [latest release](https://github.com/chrplr/r36s-kinetix/releases/latest).
 2. Insert the SD card in a PC and unzip the file into the `ports` folder of the
    EASYROMS partition.
 
