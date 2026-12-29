@@ -8,9 +8,8 @@ on the device.
 
 ## Status
 
-Tested on a PC only, with a simulated R36S joystick. It has not been tried on an R36S
-yet, so its loading time and frame rate there are unknown; the game writes both to its
-log.
+Works on an R36S running ArkOS (played on 2026-12-29). Loading time and frame rate there
+have not been recorded yet; the game writes both to its log.
 
 ## Controls
 
