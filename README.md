@@ -81,3 +81,6 @@ repository.
 Copyright (C) 2026 Christophe Pallier. The Go source code is licensed under the
 [Apache License, Version 2.0](LICENSE). That licence covers the Go source only: the
 game design and original assets remain © their respective authors / Raspberry Pi Press.
+
+The licences of SDL and of the other software inside the program are in
+[LICENSES-third-party](LICENSES-third-party).

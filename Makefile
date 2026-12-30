@@ -15,7 +15,7 @@ build:
 # Unzip the result into the card's ports/ folder.
 package: build
 	install -m 755 Kinetix.sh $(PORTS)/Kinetix.sh
-	cp LICENSE README.md $(PORTS)/kinetix/
+	cp LICENSE LICENSES-third-party README.md $(PORTS)/kinetix/
 	rm -f dist/kinetix-r36s.zip
 	cd $(PORTS) && zip -qr ../kinetix-r36s.zip Kinetix.sh kinetix
 
